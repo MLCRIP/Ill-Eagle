@@ -1,11 +1,10 @@
 # Ill Eagle Keyboard 🦅
 
-> **Development status:** Ill Eagle is under active development. No official Ill Eagle APK has been released yet.
+> **Development status:** Ill Eagle is under active development.
 
 Ill Eagle is an independent modification of [HeliBoard 4.2-beta1](https://github.com/HeliBorg/HeliBoard), itself derived from OpenBoard and the Android Open Source Project (AOSP) LatinIME. It is maintained by **MLCRIP** and is not affiliated with or endorsed by the HeliBoard, OpenBoard, Google, or AOSP maintainers.
 
-Ill Eagle adds an offline, configurable rules engine that can transform English text after normal keyboard correction. The keyboard does not request Internet permission.
-
+Ill Eagle adds configurable rules engine that can transform English text after normal keyboard correction.
 ## Current features
 
 - Single-word swaps with optional alternative replacements.
@@ -21,8 +20,7 @@ The inherited HeliBoard feature set includes configurable layouts and themes, mu
 
 ## Downloads
 
-There is currently **no official Ill Eagle APK or Google Play release**. Do not treat HeliBoard downloads as Ill Eagle builds.
-
+There is currently **no official Ill Eagle APK or Google Play release**. 
 When a public build is ready, it will be published through the [Ill Eagle releases page](https://github.com/MLCRIP/Ill-Eagle/releases) together with a link to the exact corresponding source code and applicable third-party notices.
 
 ## Documentation and project links
@@ -39,7 +37,7 @@ Ill Eagle does not currently claim an established contributor community, support
 
 ## Building
 
-The project is built with Gradle and the Android toolchain. The checked-in build scripts are the authoritative build configuration. A release build should not be distributed until its package identity, bundled dictionaries, dependency notices, signing, and exact corresponding source have been reviewed.
+The project is built with Gradle and the Android toolchain. The checked-in build scripts are the authoritative build configuration.
 
 ## Licensing
 
