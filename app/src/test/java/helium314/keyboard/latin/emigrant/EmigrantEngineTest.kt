@@ -637,4 +637,57 @@ class EmigrantEngineTest {
 
         Mockito.verify(connection, Mockito.never()).deleteTextBeforeCursor(Mockito.anyInt())
     }
+
+    @Test
+    fun testMilestone8Step2_BackspaceClearsSentenceHistoryAndPreventsStaleContext() {
+        val engine = EmigrantEngine.instance
+        val connection = Mockito.mock(RichInputConnection::class.java)
+
+        // Type "heavy traffic jam"
+        engine.processWordCommit("heavy", "heavy", " ")
+        engine.processWordCommit("traffic", "traffic", " ")
+        engine.processWordCommit("jam", "jam", " ")
+        assertEquals(3, engine.getSentenceHistoryForTesting().size)
+
+        // User presses Backspace on committed text
+        engine.onCommittedTextDeleted()
+
+        // Verify sentence history is cleared so stale context cannot trigger
+        assertEquals(0, engine.getSentenceHistoryForTesting().size)
+
+        // Typing "jam" again in isolation applies word rule ("jelly" / "marmalade") instead of stale context rule
+        val res = engine.processWordCommit("jam", "jam", " ")
+        assertTrue(res.wordToCommit == "jelly" || res.wordToCommit == "marmalade")
+    }
+
+    @Test
+    fun testMilestone8Step2_EditingCommittedTextSafelyCancelsStaleContextRules() {
+        val engine = EmigrantEngine.instance
+        val connection = Mockito.mock(RichInputConnection::class.java)
+
+        // Step 1: Type "bank" then "cash"
+        // Rule context_cash_bank: contains ["cash", "bank"], target "bank", replacement "river bank"
+        // Since "bank" was committed first (index 0), reverse-context rule on commit of "cash" (index 1)
+        // finds "bank" as an earlier target word (index 0 < 1).
+        engine.processWordCommit("bank", "bank", " ")
+        engine.processWordCommit("cash", "cash", " ")
+
+        // Expected displayed string before cursor: "bank cash" (length = 9)
+        val expectedLen = "bank cash".length
+
+        // Mock editor text before cursor returning mismatching text
+        Mockito.`when`(connection.getTextBeforeCursor(Mockito.eq(expectedLen), Mockito.anyInt()))
+            .thenReturn("different text")
+
+        // Evaluate reverse-context rules
+        val applied = engine.evaluatePhraseRulesAfterCommit(connection)
+        assertFalse(applied, "Context rule evaluation must safely fail when editor text does not match expected history")
+
+        // Verify that getTextBeforeCursor WAS actually called
+        Mockito.verify(connection).getTextBeforeCursor(Mockito.eq(expectedLen), Mockito.anyInt())
+
+        // Verify that neither deleteTextBeforeCursor nor commitText was called
+        Mockito.verify(connection, Mockito.never()).deleteTextBeforeCursor(Mockito.anyInt())
+        Mockito.verify(connection, Mockito.never()).commitText(Mockito.anyString(), Mockito.anyInt())
+    }
 }
