@@ -18,6 +18,9 @@ Ill Eagle adds configurable rules engine that can transform English text after n
 
 The inherited HeliBoard feature set includes configurable layouts and themes, multilingual typing, dictionaries, clipboard history, one-handed mode, split keyboard, and backup/restore support.
 
+stand-alone editor for words phrases etc for android and windows is here: https://github.com/MLCRIP/Eagle-Editor
+use it to add, modify or delete words, phrases etc...
+
 ## Downloads
 
 There is currently **no official Ill Eagle APK or Google Play release**. 
