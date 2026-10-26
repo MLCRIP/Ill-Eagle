@@ -21,13 +21,16 @@ The inherited HeliBoard feature set includes configurable layouts and themes, mu
 stand-alone editor for words phrases etc for android and windows is here: https://github.com/MLCRIP/Eagle-Editor
 use it to add, modify or delete words, phrases etc...
 
-## Downloads
-
+<summary>## Downloads</summary>
+<details>
 There is currently **no official Ill Eagle APK or Google Play release**. 
 When a public build is ready, it will be published through the [Ill Eagle releases page](https://github.com/MLCRIP/Ill-Eagle/releases) together with a link to the exact corresponding source code and applicable third-party notices.
+</details>
 
+<summary>
 ## Documentation and project links
-
+</summary>
+<details>
 - [Source code](https://github.com/MLCRIP/Ill-Eagle)
 - [Report an Ill Eagle issue](https://github.com/MLCRIP/Ill-Eagle/issues)
 - [Modification history](MODIFICATIONS.md)
@@ -37,13 +40,20 @@ When a public build is ready, it will be published through the [Ill Eagle releas
 - [Contribution information](CONTRIBUTING.md)
 
 Ill Eagle does not currently claim an established contributor community, support forum, wiki, or translation service.
+</details>
 
+
+<summary>
 ## Building
-
+</summary>
+<details>
 The project is built with Gradle and the Android toolchain. The checked-in build scripts are the authoritative build configuration.
+</details>
 
+<summary>
 ## Licensing
-
+</summary>
+<details>
 Ill Eagle is a modified HeliBoard work. The combined program, including the Ill Eagle modifications, is distributed under **GNU General Public License version 3 only (`GPL-3.0-only`)**. See [LICENSE](LICENSE).
 
 The repository is not offered as a choice of GPL, Apache, and Creative Commons licences. Individual incorporated components retain their applicable licences, including Apache-2.0, MIT, CC BY-SA 4.0, and other terms identified in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). See also:
@@ -64,9 +74,12 @@ These links lead to upstream projects. Their releases, issue trackers, wikis, di
 - [HeliBoard dictionary collection](https://codeberg.org/Helium314/aosp-dictionaries)
 - [OpenBoard](https://github.com/openboard-team/openboard)
 - [AOSP LatinIME](https://android.googlesource.com/platform/packages/inputmethods/LatinIME/)
+</details>
 
+<summary>
 ## Credits
-
+</summary>
+<details>
 - HeliBoard and its contributors.
 - OpenBoard and its contributors.
 - The Android Open Source Project LatinIME contributors.
@@ -74,5 +87,8 @@ These links lead to upstream projects. Their releases, issue trackers, wikis, di
 - Launcher icon by [Fabian OvrWrt](https://github.com/FabianOvrWrt), with contributions from [The Eclectic Dyslexic](https://github.com/the-eclectic-dyslexic), licensed under CC BY-SA 4.0.
 - Bengali Khipro input method by `rank_coder`, licensed under MIT terms preserved in the source and third-party notices.
 - Emoji regular-expression material by [Mathias Bynens](https://mathiasbynens.be/), licensed under MIT terms.
+</details>
 
+<summary>Copyright © 2026 MLCRIP</summary>
+<details></details>
 Copyright © 2026 MLCRIP for the Ill Eagle modifications. Existing upstream copyright notices remain applicable to their respective material.
