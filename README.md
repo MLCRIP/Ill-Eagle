@@ -1,4 +1,4 @@
-# Ill Eagle Keyboard 🦅
+# Ill Eagle Keyboard 
 
 > **Development status:** Ill Eagle is under active development.
 
