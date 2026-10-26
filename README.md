@@ -76,10 +76,8 @@ These links lead to upstream projects. Their releases, issue trackers, wikis, di
 - [AOSP LatinIME](https://android.googlesource.com/platform/packages/inputmethods/LatinIME/)
 </details>
 
-<summary>
+
 ## Credits
-</summary>
-<details>
 - HeliBoard and its contributors.
 - OpenBoard and its contributors.
 - The Android Open Source Project LatinIME contributors.
@@ -87,8 +85,8 @@ These links lead to upstream projects. Their releases, issue trackers, wikis, di
 - Launcher icon by [Fabian OvrWrt](https://github.com/FabianOvrWrt), with contributions from [The Eclectic Dyslexic](https://github.com/the-eclectic-dyslexic), licensed under CC BY-SA 4.0.
 - Bengali Khipro input method by `rank_coder`, licensed under MIT terms preserved in the source and third-party notices.
 - Emoji regular-expression material by [Mathias Bynens](https://mathiasbynens.be/), licensed under MIT terms.
-</details>
 
 <summary>Copyright © 2026 MLCRIP</summary>
-<details></details>
+<details>
 Copyright © 2026 MLCRIP for the Ill Eagle modifications. Existing upstream copyright notices remain applicable to their respective material.
+</details>
