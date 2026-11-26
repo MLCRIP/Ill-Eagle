@@ -1,0 +1,3 @@
+rootProject.name = "Ill-Eagle Enh"
+include ':app'
+include ':tools:make-emoji-keys'
